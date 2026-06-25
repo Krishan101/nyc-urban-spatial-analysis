@@ -1,0 +1,719 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.007195,
+          40.707102
+        ]
+      },
+      "properties": {
+        "id": "N001",
+        "borough": "Manhattan",
+        "green_space_pct": 11.6,
+        "flood_risk_score": 7.6,
+        "public_orgs": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.046115,
+          40.797579
+        ]
+      },
+      "properties": {
+        "id": "N002",
+        "borough": "Manhattan",
+        "green_space_pct": 6.0,
+        "flood_risk_score": 3.1,
+        "public_orgs": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.126218,
+          40.531314
+        ]
+      },
+      "properties": {
+        "id": "N003",
+        "borough": "Staten Island",
+        "green_space_pct": 25.4,
+        "flood_risk_score": 3.0,
+        "public_orgs": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.025655,
+          40.824509
+        ]
+      },
+      "properties": {
+        "id": "N004",
+        "borough": "Manhattan",
+        "green_space_pct": 20.2,
+        "flood_risk_score": 3.5,
+        "public_orgs": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.082633,
+          40.519472
+        ]
+      },
+      "properties": {
+        "id": "N006",
+        "borough": "Staten Island",
+        "green_space_pct": 5.4,
+        "flood_risk_score": 3.6,
+        "public_orgs": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.762169,
+          40.740576
+        ]
+      },
+      "properties": {
+        "id": "N007",
+        "borough": "Queens",
+        "green_space_pct": 4.0,
+        "flood_risk_score": 3.1,
+        "public_orgs": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.96338,
+          40.736837
+        ]
+      },
+      "properties": {
+        "id": "N008",
+        "borough": "Brooklyn",
+        "green_space_pct": 21.5,
+        "flood_risk_score": 8.5,
+        "public_orgs": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.832184,
+          40.681721
+        ]
+      },
+      "properties": {
+        "id": "N009",
+        "borough": "Queens",
+        "green_space_pct": 42.3,
+        "flood_risk_score": 6.8,
+        "public_orgs": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.204056,
+          40.61616
+        ]
+      },
+      "properties": {
+        "id": "N010",
+        "borough": "Staten Island",
+        "green_space_pct": 18.3,
+        "flood_risk_score": 9.9,
+        "public_orgs": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.889344,
+          40.707738
+        ]
+      },
+      "properties": {
+        "id": "N011",
+        "borough": "Brooklyn",
+        "green_space_pct": 35.4,
+        "flood_risk_score": 3.1,
+        "public_orgs": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.911043,
+          40.807639
+        ]
+      },
+      "properties": {
+        "id": "N012",
+        "borough": "The Bronx",
+        "green_space_pct": 42.5,
+        "flood_risk_score": 8.9,
+        "public_orgs": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.798472,
+          40.828101
+        ]
+      },
+      "properties": {
+        "id": "N013",
+        "borough": "The Bronx",
+        "green_space_pct": 21.7,
+        "flood_risk_score": 3.4,
+        "public_orgs": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.136666,
+          40.541539
+        ]
+      },
+      "properties": {
+        "id": "N014",
+        "borough": "Staten Island",
+        "green_space_pct": 40.6,
+        "flood_risk_score": 4.6,
+        "public_orgs": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.169141,
+          40.509664
+        ]
+      },
+      "properties": {
+        "id": "N016",
+        "borough": "Staten Island",
+        "green_space_pct": 44.8,
+        "flood_risk_score": 5.8,
+        "public_orgs": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.965285,
+          40.812174
+        ]
+      },
+      "properties": {
+        "id": "N017",
+        "borough": "Manhattan",
+        "green_space_pct": 13.5,
+        "flood_risk_score": 6.8,
+        "public_orgs": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.944281,
+          40.790105
+        ]
+      },
+      "properties": {
+        "id": "N018",
+        "borough": "The Bronx",
+        "green_space_pct": 33.0,
+        "flood_risk_score": 7.5,
+        "public_orgs": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.090917,
+          40.64552
+        ]
+      },
+      "properties": {
+        "id": "N019",
+        "borough": "Staten Island",
+        "green_space_pct": 14.8,
+        "flood_risk_score": 6.8,
+        "public_orgs": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.998352,
+          40.658026
+        ]
+      },
+      "properties": {
+        "id": "N020",
+        "borough": "Brooklyn",
+        "green_space_pct": 43.0,
+        "flood_risk_score": 9.3,
+        "public_orgs": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.857001,
+          40.726377
+        ]
+      },
+      "properties": {
+        "id": "N021",
+        "borough": "Queens",
+        "green_space_pct": 17.6,
+        "flood_risk_score": 9.9,
+        "public_orgs": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.960423,
+          40.741639
+        ]
+      },
+      "properties": {
+        "id": "N022",
+        "borough": "Manhattan",
+        "green_space_pct": 5.4,
+        "flood_risk_score": 7.6,
+        "public_orgs": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.903358,
+          40.746826
+        ]
+      },
+      "properties": {
+        "id": "N024",
+        "borough": "Brooklyn",
+        "green_space_pct": 31.7,
+        "flood_risk_score": 7.4,
+        "public_orgs": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.872562,
+          40.908738
+        ]
+      },
+      "properties": {
+        "id": "N025",
+        "borough": "The Bronx",
+        "green_space_pct": 12.7,
+        "flood_risk_score": 1.6,
+        "public_orgs": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.194965,
+          40.536318
+        ]
+      },
+      "properties": {
+        "id": "N026",
+        "borough": "Staten Island",
+        "green_space_pct": 5.1,
+        "flood_risk_score": 6.7,
+        "public_orgs": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.039863,
+          40.840642
+        ]
+      },
+      "properties": {
+        "id": "N027",
+        "borough": "Manhattan",
+        "green_space_pct": 12.2,
+        "flood_risk_score": 7.0,
+        "public_orgs": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.918763,
+          40.613292
+        ]
+      },
+      "properties": {
+        "id": "N029",
+        "borough": "Brooklyn",
+        "green_space_pct": 17.2,
+        "flood_risk_score": 4.7,
+        "public_orgs": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.934686,
+          40.712798
+        ]
+      },
+      "properties": {
+        "id": "N030",
+        "borough": "Manhattan",
+        "green_space_pct": 36.4,
+        "flood_risk_score": 2.0,
+        "public_orgs": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.125857,
+          40.515165
+        ]
+      },
+      "properties": {
+        "id": "N032",
+        "borough": "Staten Island",
+        "green_space_pct": 25.2,
+        "flood_risk_score": 1.1,
+        "public_orgs": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.008768,
+          40.860749
+        ]
+      },
+      "properties": {
+        "id": "N034",
+        "borough": "Manhattan",
+        "green_space_pct": 35.7,
+        "flood_risk_score": 5.1,
+        "public_orgs": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.897327,
+          40.789567
+        ]
+      },
+      "properties": {
+        "id": "N035",
+        "borough": "The Bronx",
+        "green_space_pct": 43.7,
+        "flood_risk_score": 6.2,
+        "public_orgs": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.781432,
+          40.657346
+        ]
+      },
+      "properties": {
+        "id": "N036",
+        "borough": "Queens",
+        "green_space_pct": 23.6,
+        "flood_risk_score": 8.7,
+        "public_orgs": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.179581,
+          40.589936
+        ]
+      },
+      "properties": {
+        "id": "N039",
+        "borough": "Staten Island",
+        "green_space_pct": 13.2,
+        "flood_risk_score": 7.0,
+        "public_orgs": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.76743,
+          40.711526
+        ]
+      },
+      "properties": {
+        "id": "N040",
+        "borough": "Queens",
+        "green_space_pct": 14.9,
+        "flood_risk_score": 3.8,
+        "public_orgs": 25
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.891447,
+          40.776426
+        ]
+      },
+      "properties": {
+        "id": "N041",
+        "borough": "Manhattan",
+        "green_space_pct": 44.8,
+        "flood_risk_score": 1.7,
+        "public_orgs": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.819059,
+          40.669393
+        ]
+      },
+      "properties": {
+        "id": "N042",
+        "borough": "Queens",
+        "green_space_pct": 5.0,
+        "flood_risk_score": 3.2,
+        "public_orgs": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.832234,
+          40.898199
+        ]
+      },
+      "properties": {
+        "id": "N043",
+        "borough": "The Bronx",
+        "green_space_pct": 28.3,
+        "flood_risk_score": 9.9,
+        "public_orgs": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.962464,
+          40.809958
+        ]
+      },
+      "properties": {
+        "id": "N044",
+        "borough": "Manhattan",
+        "green_space_pct": 42.1,
+        "flood_risk_score": 1.9,
+        "public_orgs": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.932413,
+          40.845454
+        ]
+      },
+      "properties": {
+        "id": "N045",
+        "borough": "Manhattan",
+        "green_space_pct": 8.7,
+        "flood_risk_score": 3.5,
+        "public_orgs": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.887734,
+          40.7082
+        ]
+      },
+      "properties": {
+        "id": "N046",
+        "borough": "Brooklyn",
+        "green_space_pct": 23.7,
+        "flood_risk_score": 3.3,
+        "public_orgs": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.937746,
+          40.897496
+        ]
+      },
+      "properties": {
+        "id": "N047",
+        "borough": "The Bronx",
+        "green_space_pct": 16.3,
+        "flood_risk_score": 2.2,
+        "public_orgs": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.87637,
+          40.853069
+        ]
+      },
+      "properties": {
+        "id": "N048",
+        "borough": "The Bronx",
+        "green_space_pct": 2.4,
+        "flood_risk_score": 1.7,
+        "public_orgs": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.171125,
+          40.505265
+        ]
+      },
+      "properties": {
+        "id": "N049",
+        "borough": "Staten Island",
+        "green_space_pct": 25.8,
+        "flood_risk_score": 4.9,
+        "public_orgs": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.74752,
+          40.792037
+        ]
+      },
+      "properties": {
+        "id": "N050",
+        "borough": "Queens",
+        "green_space_pct": 39.0,
+        "flood_risk_score": 9.1,
+        "public_orgs": 7
+      }
+    }
+  ]
+}

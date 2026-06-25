@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NYC Urban Spatial Analysis - Krishan Kumar Gupta</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; }
+        #map { height: 100vh; }
+        .legend {
+            position: absolute;
+            bottom: 30px;
+            right: 10px;
+            background: white;
+            padding: 12px 16px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+            font-size: 13px;
+        }
+        .legend h4 { margin: 0 0 8px 0; color: #333; }
+        .legend-item { display: flex; align-items: center; margin: 4px 0; }
+        .dot { width: 14px; height: 14px; border-radius: 50%; margin-right: 8px; }
+        .title-box {
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            padding: 8px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+            font-size: 15px;
+            font-weight: bold;
+            color: #1a2744;
+        }
+    </style>
+</head>
+<body>
+<div id="map"></div>
+<div class="title-box">NYC Urban Indicators | Spatial Data Visualization</div>
+<div class="legend">
+    <h4>Flood Risk Score</h4>
+    <div class="legend-item"><div class="dot" style="background:#2ecc71"></div>Low (1-3)</div>
+    <div class="legend-item"><div class="dot" style="background:#f39c12"></div>Medium (4-6)</div>
+    <div class="legend-item"><div class="dot" style="background:#e74c3c"></div>High (7-10)</div>
+    <br>
+    <small>Circle size = Public Org count</small>
+</div>
+<script>
+    var map = L.map('map').setView([40.7128, -73.9], 11);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: 'OpenStreetMap contributors'
+    }).addTo(map);
+    
+    L.circleMarker([40.707102, -74.007195], {
+        radius: 9,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N001: Manhattan<br>Green Space: 11.6%<br>Flood Risk: 7.6/10<br>Public Orgs: 22');
+
+    L.circleMarker([40.797579, -74.046115], {
+        radius: 9,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N002: Manhattan<br>Green Space: 6.0%<br>Flood Risk: 3.1/10<br>Public Orgs: 20');
+
+    L.circleMarker([40.531314, -74.126218], {
+        radius: 8,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N003: Staten Island<br>Green Space: 25.4%<br>Flood Risk: 3.0/10<br>Public Orgs: 19');
+
+    L.circleMarker([40.824509, -74.025655], {
+        radius: 6,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N004: Manhattan<br>Green Space: 20.2%<br>Flood Risk: 3.5/10<br>Public Orgs: 7');
+
+    L.circleMarker([40.519472, -74.082633], {
+        radius: 9,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N006: Staten Island<br>Green Space: 5.4%<br>Flood Risk: 3.6/10<br>Public Orgs: 21');
+
+    L.circleMarker([40.740576, -73.762169], {
+        radius: 7,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N007: Queens<br>Green Space: 4.0%<br>Flood Risk: 3.1/10<br>Public Orgs: 10');
+
+    L.circleMarker([40.736837, -73.96338], {
+        radius: 6,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N008: Brooklyn<br>Green Space: 21.5%<br>Flood Risk: 8.5/10<br>Public Orgs: 6');
+
+    L.circleMarker([40.681721, -73.832184], {
+        radius: 9,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N009: Queens<br>Green Space: 42.3%<br>Flood Risk: 6.8/10<br>Public Orgs: 20');
+
+    L.circleMarker([40.61616, -74.204056], {
+        radius: 9,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N010: Staten Island<br>Green Space: 18.3%<br>Flood Risk: 9.9/10<br>Public Orgs: 21');
+
+    L.circleMarker([40.707738, -73.889344], {
+        radius: 5,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N011: Brooklyn<br>Green Space: 35.4%<br>Flood Risk: 3.1/10<br>Public Orgs: 2');
+
+    L.circleMarker([40.807639, -73.911043], {
+        radius: 7,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N012: The Bronx<br>Green Space: 42.5%<br>Flood Risk: 8.9/10<br>Public Orgs: 11');
+
+    L.circleMarker([40.828101, -73.798472], {
+        radius: 6,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N013: The Bronx<br>Green Space: 21.7%<br>Flood Risk: 3.4/10<br>Public Orgs: 8');
+
+    L.circleMarker([40.541539, -74.136666], {
+        radius: 6,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N014: Staten Island<br>Green Space: 40.6%<br>Flood Risk: 4.6/10<br>Public Orgs: 8');
+
+    L.circleMarker([40.509664, -74.169141], {
+        radius: 8,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N016: Staten Island<br>Green Space: 44.8%<br>Flood Risk: 5.8/10<br>Public Orgs: 18');
+
+    L.circleMarker([40.812174, -73.965285], {
+        radius: 5,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N017: Manhattan<br>Green Space: 13.5%<br>Flood Risk: 6.8/10<br>Public Orgs: 4');
+
+    L.circleMarker([40.790105, -73.944281], {
+        radius: 8,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N018: The Bronx<br>Green Space: 33.0%<br>Flood Risk: 7.5/10<br>Public Orgs: 17');
+
+    L.circleMarker([40.64552, -74.090917], {
+        radius: 9,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N019: Staten Island<br>Green Space: 14.8%<br>Flood Risk: 6.8/10<br>Public Orgs: 20');
+
+    L.circleMarker([40.658026, -73.998352], {
+        radius: 5,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N020: Brooklyn<br>Green Space: 43.0%<br>Flood Risk: 9.3/10<br>Public Orgs: 1');
+
+    L.circleMarker([40.726377, -73.857001], {
+        radius: 7,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N021: Queens<br>Green Space: 17.6%<br>Flood Risk: 9.9/10<br>Public Orgs: 10');
+
+    L.circleMarker([40.741639, -73.960423], {
+        radius: 5,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N022: Manhattan<br>Green Space: 5.4%<br>Flood Risk: 7.6/10<br>Public Orgs: 3');
+
+    L.circleMarker([40.746826, -73.903358], {
+        radius: 7,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N024: Brooklyn<br>Green Space: 31.7%<br>Flood Risk: 7.4/10<br>Public Orgs: 13');
+
+    L.circleMarker([40.908738, -73.872562], {
+        radius: 5,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N025: The Bronx<br>Green Space: 12.7%<br>Flood Risk: 1.6/10<br>Public Orgs: 1');
+
+    L.circleMarker([40.536318, -74.194965], {
+        radius: 6,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N026: Staten Island<br>Green Space: 5.1%<br>Flood Risk: 6.7/10<br>Public Orgs: 8');
+
+    L.circleMarker([40.840642, -74.039863], {
+        radius: 6,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N027: Manhattan<br>Green Space: 12.2%<br>Flood Risk: 7.0/10<br>Public Orgs: 7');
+
+    L.circleMarker([40.613292, -73.918763], {
+        radius: 9,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N029: Brooklyn<br>Green Space: 17.2%<br>Flood Risk: 4.7/10<br>Public Orgs: 24');
+
+    L.circleMarker([40.712798, -73.934686], {
+        radius: 6,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N030: Manhattan<br>Green Space: 36.4%<br>Flood Risk: 2.0/10<br>Public Orgs: 7');
+
+    L.circleMarker([40.515165, -74.125857], {
+        radius: 5,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N032: Staten Island<br>Green Space: 25.2%<br>Flood Risk: 1.1/10<br>Public Orgs: 3');
+
+    L.circleMarker([40.860749, -74.008768], {
+        radius: 7,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N034: Manhattan<br>Green Space: 35.7%<br>Flood Risk: 5.1/10<br>Public Orgs: 14');
+
+    L.circleMarker([40.789567, -73.897327], {
+        radius: 8,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N035: The Bronx<br>Green Space: 43.7%<br>Flood Risk: 6.2/10<br>Public Orgs: 18');
+
+    L.circleMarker([40.657346, -73.781432], {
+        radius: 6,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N036: Queens<br>Green Space: 23.6%<br>Flood Risk: 8.7/10<br>Public Orgs: 6');
+
+    L.circleMarker([40.589936, -74.179581], {
+        radius: 7,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N039: Staten Island<br>Green Space: 13.2%<br>Flood Risk: 7.0/10<br>Public Orgs: 11');
+
+    L.circleMarker([40.711526, -73.76743], {
+        radius: 10,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N040: Queens<br>Green Space: 14.9%<br>Flood Risk: 3.8/10<br>Public Orgs: 25');
+
+    L.circleMarker([40.776426, -73.891447], {
+        radius: 6,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N041: Manhattan<br>Green Space: 44.8%<br>Flood Risk: 1.7/10<br>Public Orgs: 7');
+
+    L.circleMarker([40.669393, -73.819059], {
+        radius: 7,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N042: Queens<br>Green Space: 5.0%<br>Flood Risk: 3.2/10<br>Public Orgs: 10');
+
+    L.circleMarker([40.898199, -73.832234], {
+        radius: 9,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N043: The Bronx<br>Green Space: 28.3%<br>Flood Risk: 9.9/10<br>Public Orgs: 21');
+
+    L.circleMarker([40.809958, -73.962464], {
+        radius: 6,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N044: Manhattan<br>Green Space: 42.1%<br>Flood Risk: 1.9/10<br>Public Orgs: 5');
+
+    L.circleMarker([40.845454, -73.932413], {
+        radius: 6,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N045: Manhattan<br>Green Space: 8.7%<br>Flood Risk: 3.5/10<br>Public Orgs: 7');
+
+    L.circleMarker([40.7082, -73.887734], {
+        radius: 5,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N046: Brooklyn<br>Green Space: 23.7%<br>Flood Risk: 3.3/10<br>Public Orgs: 2');
+
+    L.circleMarker([40.897496, -73.937746], {
+        radius: 6,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N047: The Bronx<br>Green Space: 16.3%<br>Flood Risk: 2.2/10<br>Public Orgs: 9');
+
+    L.circleMarker([40.853069, -73.87637], {
+        radius: 9,
+        fillColor: '#2ecc71',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N048: The Bronx<br>Green Space: 2.4%<br>Flood Risk: 1.7/10<br>Public Orgs: 23');
+
+    L.circleMarker([40.505265, -74.171125], {
+        radius: 5,
+        fillColor: '#f39c12',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N049: Staten Island<br>Green Space: 25.8%<br>Flood Risk: 4.9/10<br>Public Orgs: 2');
+
+    L.circleMarker([40.792037, -73.74752], {
+        radius: 6,
+        fillColor: '#e74c3c',
+        color: '#fff',
+        weight: 1,
+        opacity: 1,
+        fillOpacity: 0.8
+    }).addTo(map).bindPopup('N050: Queens<br>Green Space: 39.0%<br>Flood Risk: 9.1/10<br>Public Orgs: 7');
+
+</script>
+</body>
+</html>
